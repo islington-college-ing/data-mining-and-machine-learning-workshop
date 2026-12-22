@@ -132,3 +132,13 @@ def test_lab_runs_inside_the_main_app(name):
     at = AppTest.from_string(script, default_timeout=90).run()
     assert not at.exception, at.exception
     assert at.metric or at.dataframe
+
+
+def test_capstone_application():
+    at = AppTest.from_file(str(ROOT / "week-12" / "app" / "app.py"), default_timeout=60).run()
+    assert not at.exception, at.exception
+    before = at.metric[0].value
+    next(s for s in at.selectbox if s.label == "Deposit paid").set_value("Full").run()
+    assert int(at.metric[0].value.rstrip("%")) < int(before.rstrip("%"))
+    next(n for n in at.number_input if n.label == "Days booked ahead").set_value(400).run()
+    assert at.warning, "values outside the training data should raise a warning"
