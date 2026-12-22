@@ -31,13 +31,14 @@ _Last updated: 22 December 2026 · Maintainer: Er. Prabin Silwal_
 | All 44 notebooks from a new copy of the repository, with freshly downloaded data | All run without errors or warnings |
 | All 44 notebooks with older libraries (NumPy 2.0, pandas 2.2, scikit-learn 1.6, TensorFlow 2.19) | All run. Conclusions stay the same, and some last digits differ. |
 | Links, anchors, Colab addresses, notebook order and weekly structure | No problems |
+| Mathematics and diagrams | All 2,167 formulas and 19 diagrams are valid |
 | Slides: commands, file names, section numbers and expected results | Compared with the notebooks and labs. Every slide was looked at. |
 
 ## Not tested yet
 
 | What | Why it matters | How to test it |
 |---|---|---|
-| **Google Colab itself** | Many students will use it. The addresses are checked, but the notebooks were not opened there. | Open notebook 1 of Weeks 1, 5 and 10, and `labs_in_colab.ipynb`, before the first class |
+| **Running code in Google Colab** | Many students will use it. The Week 1 link opens and shows the notebook correctly. Running the cells needs a Google account, so nobody has done that yet. | Open notebook 1 of Weeks 1, 5 and 10, and `labs_in_colab.ipynb`, before the first class |
 | **Windows, macOS and other Python versions** | Everything ran on Linux with Python 3.12 | Follow the [setup guide](setup-guide.md) on one computer of each kind |
 | **The look of the labs in a browser** | The tests read the page and its charts, but no person has looked at the design on different screens | Open each lab once on the classroom projector |
 | **A public web address for the labs** | Students could then use them without installing anything | Follow the steps for lecturers on the [labs page](../interactive-labs/README.md) |

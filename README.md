@@ -127,7 +127,7 @@ describe("german_credit")
 data = load("german_credit")
 ```
 
-> **Synthetic data is labelled synthetic.** We created several datasets about Nepal for teaching, because suitable public data was not available. Never quote them as facts about Nepal.
+> **Synthetic data is labelled synthetic.** We created several datasets about Nepal for teaching, because we did not find suitable public data. Never quote them as facts about Nepal.
 
 ## Assessment preparation
 
