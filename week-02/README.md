@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 2 lab slides](../slides/week-02-lab-crisp-dm-and-data-preparation.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. A complete CRISP-DM project](notebooks/01_crisp_dm_walkthrough.ipynb) | Take a loan-default problem through all six phases, then save the model and score a new application | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-02/notebooks/01_crisp_dm_walkthrough.ipynb) |

@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 4 lab slides](../slides/week-04-lab-neural-network-fundamentals.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Perceptron and network from scratch](notebooks/01_perceptron_and_mlp_from_scratch.ipynb) | Solve AND, fail at XOR, work through backpropagation by hand, and test networks on customer churn | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-04/notebooks/01_perceptron_and_mlp_from_scratch.ipynb) |

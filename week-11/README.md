@@ -18,6 +18,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 11 lab slides](../slides/week-11-lab-state-of-the-art-and-real-world-applications.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Explainability and fairness](notebooks/01_explainability_and_fairness.ipynb) | Calculate SHAP values by hand, write LIME from scratch, and audit a credit model | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-11/notebooks/01_explainability_and_fairness.ipynb) |

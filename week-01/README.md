@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 1 lab slides](../slides/week-01-lab-introduction-to-data-mining-and-machine-learning.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Python tools and EDA](notebooks/01_introduction_and_eda.ipynb) | Explore electricity in Nepal and student performance | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-01/notebooks/01_introduction_and_eda.ipynb) |

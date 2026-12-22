@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 6 lab slides](../slides/week-06-lab-clustering.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. K-Means from scratch](notebooks/01_kmeans.ipynb) | Watch every round, compare starting methods, choose $k$ | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-06/notebooks/01_kmeans.ipynb) |

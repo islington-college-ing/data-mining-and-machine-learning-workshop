@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 5 lab slides](../slides/week-05-lab-decision-trees-and-ensemble-learning.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Decision trees](notebooks/01_decision_trees.ipynb) | Choose splits by hand, build a tree, see it overfit, and prune it | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-05/notebooks/01_decision_trees.ipynb) |

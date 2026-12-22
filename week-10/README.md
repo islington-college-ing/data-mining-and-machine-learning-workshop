@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 10 lab slides](../slides/week-10-lab-advanced-deep-learning.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Convolution from scratch](notebooks/01_convolution_from_scratch.ipynb) | Slide filters over a real photo, check your code against Keras, and measure vanishing gradients | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-10/notebooks/01_convolution_from_scratch.ipynb) |

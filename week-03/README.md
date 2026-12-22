@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 3 lab slides](../slides/week-03-lab-regression-and-predictive-modelling.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Linear regression](notebooks/01_linear_regression.ipynb) | Fit a line in four ways, predict house prices with many features, and check the residuals on synthetic and real data | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-03/notebooks/01_linear_regression.ipynb) |

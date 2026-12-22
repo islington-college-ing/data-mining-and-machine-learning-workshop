@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 8 lab slides](../slides/week-08-lab-model-evaluation-and-performance-optimization.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Metrics, thresholds and costs](notebooks/01_metrics_and_thresholds.ipynb) | Build the metrics and curves by hand, then set a fraud alarm from costs in rupees | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-08/notebooks/01_metrics_and_thresholds.ipynb) |

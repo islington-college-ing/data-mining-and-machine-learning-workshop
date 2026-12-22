@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 7 lab slides](../slides/week-07-lab-association-rule-mining.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Apriori and FP-Growth](notebooks/01_apriori_and_fp_growth.ipynb) | Mine five receipts by hand and in code, draw an FP-tree, compare speed | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-07/notebooks/01_apriori_and_fp_growth.ipynb) |

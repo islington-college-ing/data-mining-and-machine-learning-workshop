@@ -17,6 +17,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 9 lab slides](../slides/week-09-lab-dimensionality-reduction-and-feature-engineering.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Principal component analysis](notebooks/01_pca.ipynb) | PCA by hand and from scratch, rebuild digits, measure accuracy and time | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-09/notebooks/01_pca.ipynb) |
