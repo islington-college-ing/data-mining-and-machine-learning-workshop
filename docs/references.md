@@ -72,7 +72,7 @@ Bibliographic details were checked online while the notes were written. **Check 
 - Hochreiter, S. and Schmidhuber, J. (1997) 'Long short-term memory', *Neural Computation*, 9(8), pp. 1735-1780. *(Week 10)*
 - Hubert, L. and Arabie, P. (1985) 'Comparing partitions', *Journal of Classification*, 2, pp. 193-218. *(Week 6)*
 - Jolliffe, I. T. and Cadima, J. (2016) 'Principal component analysis: a review and recent developments', *Philosophical Transactions of the Royal Society A*, 374(2065), 20150202. *(Week 9)*
-- Kapoor, S. and Narayanan, A. (2023) 'Leakage and the reproducibility crisis in machine-learning-based science', *Patterns*, 4(9), 100804. *(Weeks 2, 11)*
+- Kapoor, S. and Narayanan, A. (2023) 'Leakage and the reproducibility crisis in machine-learning-based science', *Patterns*, 4(9), 100804. *(Weeks 2, 11, 12)*
 - Kaufman, S., Rosset, S., Perlich, C. and Stitelman, O. (2012) 'Leakage in data mining: formulation, detection, and avoidance', *ACM Transactions on Knowledge Discovery from Data*, 6(4), article 15. *(Week 2)*
 - Kingma, D. P. and Ba, J. (2015) 'Adam: a method for stochastic optimization', *ICLR*. *(Week 4)*
 - Kleinberg, J. (2002) 'An impossibility theorem for clustering', *NIPS*, 15, pp. 463-470. *(Week 6)*
@@ -88,9 +88,9 @@ Bibliographic details were checked online while the notes were written. **Check 
 - Lundberg, S. M. and Lee, S.-I. (2017) 'A unified approach to interpreting model predictions', *NeurIPS*, 30, pp. 4765-4774. *(Week 11)*
 - Makridakis, S., Spiliotis, E. and Assimakopoulos, V. (2018) 'Statistical and machine learning forecasting methods: concerns and ways forward', *PLoS ONE*, 13(3), e0194889. *(Week 10)*
 - Matzka, S. (2020) 'Explainable artificial intelligence for predictive maintenance applications', *AI4I*, pp. 69-74. *(case studies)*
-- Mitchell, M. et al. (2019) 'Model cards for model reporting', *FAT\**, pp. 220-229. *(Week 11)*
+- Mitchell, M. et al. (2019) 'Model cards for model reporting', *FAT\**, pp. 220-229. *(Weeks 11, 12)*
 - Moustafa, N. and Slay, J. (2015) 'UNSW-NB15: a comprehensive data set for network intrusion detection systems', *MilCIS*, pp. 1-6. *(case studies)*
-- Nadeau, C. and Bengio, Y. (2003) 'Inference for the generalization error', *Machine Learning*, 52, pp. 239-281. *(Week 8)*
+- Nadeau, C. and Bengio, Y. (2003) 'Inference for the generalization error', *Machine Learning*, 52, pp. 239-281. *(Weeks 8, 12)*
 - Obermeyer, Z., Powers, B., Vogeli, C. and Mullainathan, S. (2019) 'Dissecting racial bias in an algorithm used to manage the health of populations', *Science*, 366(6464), pp. 447-453. *(Week 11)*
 - Pace, R. K. and Barry, R. (1997) 'Sparse spatial autoregressions', *Statistics & Probability Letters*, 33(3), pp. 291-297. *(Week 3)*
 - Pan, S. J. and Yang, Q. (2010) 'A survey on transfer learning', *IEEE Transactions on Knowledge and Data Engineering*, 22(10), pp. 1345-1359. *(Week 11)*
@@ -106,9 +106,10 @@ Bibliographic details were checked online while the notes were written. **Check 
 - Saito, T. and Rehmsmeier, M. (2015) 'The precision-recall plot is more informative than the ROC plot when evaluating binary classifiers on imbalanced datasets', *PLoS ONE*, 10(3), e0118432. *(Weeks 8, 11)*
 - Sambasivan, N. et al. (2021) '"Everyone wants to do the model work, not the data work": data cascades in high-stakes AI', *CHI*. *(Week 2)*
 - Sandler, M. et al. (2018) 'MobileNetV2: inverted residuals and linear bottlenecks', *CVPR*, pp. 4510-4520. *(Week 11)*
-- Schröer, C., Kruse, F. and Marx Gómez, J. (2021) 'A systematic literature review on applying CRISP-DM process model', *Procedia Computer Science*, 181, pp. 526-534. *(Week 2)*
+- Schröer, C., Kruse, F. and Marx Gómez, J. (2021) 'A systematic literature review on applying CRISP-DM process model', *Procedia Computer Science*, 181, pp. 526-534. *(Weeks 2, 12)*
 - Schubert, E. (2023) 'Stop using the elbow criterion for k-means and how to choose the number of clusters instead', *SIGKDD Explorations*, 25(1), pp. 36-42. *(Week 6)*
 - Schubert, E., Sander, J., Ester, M., Kriegel, H.-P. and Xu, X. (2017) 'DBSCAN revisited, revisited: why and how you should (still) use DBSCAN', *ACM Transactions on Database Systems*, 42(3), article 19. *(Week 6)*
+- Sculley, D. et al. (2015) 'Hidden technical debt in machine learning systems', *NeurIPS*, 28, pp. 2503-2511. *(Week 12)*
 - Slack, D. et al. (2020) 'Fooling LIME and SHAP: adversarial attacks on post hoc explanation methods', *AIES*, pp. 180-186. *(Week 11)*
 - Spracklen, J. et al. (2025) 'We have a package for you! A comprehensive analysis of package hallucinations by code generating LLMs', *USENIX Security*, pp. 3687-3706. *(Week 11)*
 - Srivastava, N. et al. (2014) 'Dropout: a simple way to prevent neural networks from overfitting', *Journal of Machine Learning Research*, 15, pp. 1929-1958. *(Week 10)*
