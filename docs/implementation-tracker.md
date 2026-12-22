@@ -1,21 +1,55 @@
 # Implementation tracker
 
-What is finished, what is being built and what is still to come. A component is marked **Done** only after its code has been run and its links checked.
+What is finished, what has been tested and what has not. A component is marked **Done** only after its code has been run and its links checked.
 
-**Status key:** ✅ Done and tested · 🔨 Being built · ⬜ Not started
+**Status key:** ✅ Done and tested · 🟡 Done, but not everything is tested · ⬜ Waiting
 
-_Last updated: 22 December 2026_
+_Last updated: 22 December 2026 · Maintainer: Er. Prabin Silwal_
 
-## Roadmap
+## Components
 
-| Phase | What it delivers | Status |
+| Phase | Component | Status |
 |---|---|:-:|
-| 1. Audit and planning | Repository audit, [curriculum reconciliation](curriculum-map.md), this roadmap | ✅ |
-| 2. Foundation | Structure, student portal, setup guide, shared Python package, dataset catalogue, tests | 🔨 |
-| 3. Weekly content | Lecture notes, workshop guides, notebooks, exercises and solutions for 12 weeks | ⬜ |
-| 4. Interactive labs | Seven browser-based playgrounds with working controls | ⬜ |
-| 5. Assessment and capstone | Case studies, coursework support, examination practice | ⬜ |
-| 6. Validation | Every notebook, lab and link tested from a clean copy | ⬜ |
+| 1. Audit and planning | Repository audit, [curriculum reconciliation](curriculum-map.md) of 85 topics | ✅ |
+| 2. Foundation | Structure, [student portal](../README.md), [setup guide](setup-guide.md), shared package, 16 datasets, tests | ✅ |
+| 3. Weekly content | Notes, workshop guides, notebooks, exercises and solutions for all 12 weeks | ✅ |
+| 3. Weekly content | Google Colab links | 🟡 |
+| 4. Interactive labs | [Seven labs](../interactive-labs/README.md), one home page, and a small capstone application | ✅ |
+| 4. Interactive labs | Running the labs inside Google Colab | 🟡 |
+| 5. Assessment and capstone | 16 case studies, project guidelines, [assessment guide](assessment-guide.md), [practice paper](../resources/practice-questions.md), capstone template and worked example | ✅ |
+| 6. Class slides | [19 PowerPoint decks](../slides/README.md): one for each week and one for each lab | ✅ |
+| 7. Licence | A licence file for the repository | ⬜ |
+
+## What was tested, and how
+
+| Test | Result |
+|---|---|
+| From-scratch algorithms against scikit-learn and mlxtend, and datasets against their generators | 43 tests pass |
+| Every control of every lab changes the page | Passes for all seven labs |
+| Every option in every list, with the controls it brings up | Passes |
+| 175 random combinations of settings, plus 525 more in a one-time run | No crash. This test found one crash with many DBSCAN clusters, which is fixed. |
+| All 44 notebooks from a new copy of the repository, with freshly downloaded data | All run without errors or warnings |
+| All 44 notebooks with older libraries (NumPy 2.0, pandas 2.2, scikit-learn 1.6, TensorFlow 2.19) | All run. Conclusions stay the same, and some last digits differ. |
+| Links, anchors, Colab addresses, notebook order and weekly structure | No problems |
+| Slides: commands, file names, section numbers and expected results | Compared with the notebooks and labs. Every slide was looked at. |
+
+## Not tested yet
+
+| What | Why it matters | How to test it |
+|---|---|---|
+| **Google Colab itself** | Many students will use it. The addresses are checked, but the notebooks were not opened there. | Open notebook 1 of Weeks 1, 5 and 10, and `labs_in_colab.ipynb`, before the first class |
+| **Windows, macOS and other Python versions** | Everything ran on Linux with Python 3.12 | Follow the [setup guide](setup-guide.md) on one computer of each kind |
+| **The look of the labs in a browser** | The tests read the page and its charts, but no person has looked at the design on different screens | Open each lab once on the classroom projector |
+| **A public web address for the labs** | Students could then use them without installing anything | Follow the steps for lecturers on the [labs page](../interactive-labs/README.md) |
+| **Real class time** | The two-hour plans are estimates | Note where a class runs over, and shorten that step |
+
+## Known issues
+
+- **Warnings with mixed versions.** With scikit-learn 1.6 and SciPy 1.18 together, logistic regression prints "Unknown solver options". It is harmless. Update scikit-learn to remove it.
+- **Small differences in results.** Neural networks, t-SNE and running times depend on the computer. The text says so where it matters.
+- **Datasets about Nepal are synthetic** unless the [catalogue](dataset-catalog.md) says otherwise. Replace them when suitable public data appears.
+- **German credit data** has a known error in the column about sex and marital status, so the material never compares women and men with it.
+- **Large downloads.** Weeks 10 and 11 download about 30 MB once.
 
 ## Audit result
 

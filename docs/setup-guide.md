@@ -121,6 +121,7 @@ python -m pip install -r requirements-lock.txt
 | XGBoost on a Mac says `libomp` is missing | Run `brew install libomp` |
 | `Could not download ...` | Check your connection. The message gives an address and a folder for saving the file by hand. |
 | Training is very slow | Close other programs, or use Colab. If a small model takes minutes, set `OMP_NUM_THREADS=1` before you start Python. |
+| `Unknown solver options: iprint` | Harmless. Your scikit-learn is older than your SciPy. Run `python -m pip install -U scikit-learn`. |
 | Your numbers differ slightly from the saved ones | Normal. Library versions and processors differ. The conclusions should still hold. |
 
 Still stuck? Write down the **full** error message and what you ran, then ask in class or open an issue on GitHub.
