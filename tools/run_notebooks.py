@@ -55,7 +55,8 @@ if __name__ == "__main__":
     for where in args.where:
         target = ROOT / where
         paths += [target] if target.suffix == ".ipynb" else sorted(target.glob("**/*.ipynb"))
-    paths = [p for p in paths if ".ipynb_checkpoints" not in p.parts and "venv" not in str(p.relative_to(ROOT))]
+    # labs_in_colab.ipynb works only inside Google Colab
+    paths = [p for p in paths if p.name != "labs_in_colab.ipynb" and ".ipynb_checkpoints" not in p.parts and "venv" not in str(p.relative_to(ROOT))]
     results = [run(p, not args.check) for p in paths]
     print(f"{sum(results)} of {len(results)} notebooks ran without errors")
     sys.exit(not all(results))

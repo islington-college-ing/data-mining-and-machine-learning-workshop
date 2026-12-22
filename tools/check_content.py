@@ -76,6 +76,8 @@ def check_notebook(path: Path) -> None:
     if COLAB + rel not in nb.cells[0].source:
         problems.append(f"{path}: Colab badge does not match this path")
     code = [c for c in nb.cells if c.cell_type == "code"]
+    if path.name == "labs_in_colab.ipynb":  # needs Google Colab, so it has no saved run
+        return
     if [c.execution_count for c in code] != list(range(1, len(code) + 1)):
         problems.append(f"{path}: not run from top to bottom")
     if any(o.output_type == "error" for c in code for o in c.outputs):
