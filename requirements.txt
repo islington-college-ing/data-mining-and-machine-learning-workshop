@@ -1,6 +1,6 @@
 # Tested versions are listed in requirements-lock.txt
 # Python version requirement
-python_version >= "3.11" and python_version < "3.12"
+# python_version >= "3.11" and python_version < "3.12"
 
 numpy>=1.26
 pandas>=2.2
