@@ -1,6 +1,7 @@
 """Open every lab, move every control and check that the page really changes."""
 
 import json
+import random
 
 import pytest
 from streamlit.testing.v1 import AppTest
@@ -117,6 +118,49 @@ def test_every_choice_works_with_its_own_controls(name, label):
                 at.button[0].click().run()
             assert not at.exception, (option, text, at.exception)
             assert picture(at) != before, f"{option}: {text} does nothing"
+
+
+def random_value(kind, widget, rng):
+    if kind in ("selectbox", "radio"):
+        return rng.choice([o for o in widget.options if "downloads" not in o])
+    if kind == "select_slider":
+        return type(widget.value)(rng.choice(list(widget.options)))
+    if kind == "toggle":
+        return rng.random() < 0.5
+    if kind == "multiselect":
+        return rng.sample(list(widget.options), rng.randint(1, len(widget.options)))
+    if kind == "number_input":
+        return rng.randint(int(widget.min), int(min(widget.max, 100)))
+    steps = round((widget.max - widget.min) / widget.step)
+    return type(widget.value)(widget.min + rng.randint(0, steps) * widget.step)
+
+
+@pytest.mark.parametrize("name", LABS)
+def test_random_combinations_never_crash(name):
+    """Students combine settings that nobody planned. Change three controls at a time, 25 times."""
+    rng = random.Random(7)
+    at, history = open_lab(name), []
+    for _ in range(25):
+        for kind, _, widget in rng.sample(list(controls(at)), 3):
+            value = random_value(kind, widget, rng)
+            history.append((widget.label, value))
+            widget.set_value(value)
+        at.run()
+        if at.button and not at.exception:
+            at.button[0].click().run()
+        assert not at.exception, (history[-6:], at.exception)
+
+
+@pytest.mark.parametrize("eps", [0.05, 0.1, 0.2, 1.5])
+def test_dbscan_draws_any_number_of_clusters(eps):
+    """A small radius gives dozens of clusters, or only noise."""
+    at = open_lab("clustering")
+    next(s for s in at.selectbox if s.label == "Dataset").set_value("Two moons")
+    next(s for s in at.selectbox if s.label == "Algorithm").set_value("DBSCAN")
+    at.run()
+    next(s for s in at.slider if s.label.startswith("Epsilon")).set_value(eps)
+    at.run()
+    assert not at.exception, at.exception
 
 
 def test_home_page_opens():

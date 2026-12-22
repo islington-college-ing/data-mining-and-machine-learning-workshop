@@ -146,7 +146,7 @@ def scatter(labels, title, regions=False):
             marker=dict(
                 size=7,
                 color="lightgrey" if noise else PALETTE[c % 8],
-                symbol="x" if noise else ["circle", "diamond"][c // 8],
+                symbol="x" if noise else ["circle", "diamond", "square", "triangle-up", "cross"][c // 8 % 5],
                 line=dict(color="white", width=0.5),
             ),
         )
