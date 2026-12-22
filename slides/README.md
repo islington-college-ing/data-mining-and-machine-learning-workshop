@@ -17,6 +17,19 @@ One PowerPoint deck for each lab. The lecturer shows them in class, and students
 | 9 | Dimensionality reduction and feature engineering | [Open](week-09-lab-dimensionality-reduction-and-feature-engineering.pptx) |
 | 10 | Advanced deep learning | [Open](week-10-lab-advanced-deep-learning.pptx) |
 | 11 | State of the art and real-world applications | [Open](week-11-lab-state-of-the-art-and-real-world-applications.pptx) |
+| 12 | Integration, capstone and coursework | [Open](week-12-lab-integration-capstone-and-coursework.pptx) |
+
+## Interactive labs
+
+| Lab | Slides |
+|---|---|
+| Association rules | [Open](lab-association-rules.pptx) |
+| Classification | [Open](lab-classification.pptx) |
+| Clustering | [Open](lab-clustering.pptx) |
+| Dimensionality reduction | [Open](lab-dimensionality-reduction.pptx) |
+| Model evaluation | [Open](lab-model-evaluation.pptx) |
+| Neural networks | [Open](lab-neural-networks.pptx) |
+| Regression | [Open](lab-regression.pptx) |
 
 ## How to use a deck
 
@@ -26,4 +39,4 @@ One PowerPoint deck for each lab. The lecturer shows them in class, and students
 
 The answers are in the notes, so remove the notes before you share a deck with students if you want them to work the answers out first. In PowerPoint: **File > Info > Check for Issues > Inspect Document**, then remove **Presentation Notes**.
 
-The outputs on the slides come from our own runs of the notebooks. Other computers can differ in the last decimals, and times depend on the machine.
+The outputs on the slides come from our own runs of the notebooks and labs. Other computers can differ in the last decimals, and times depend on the machine.

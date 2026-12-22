@@ -110,7 +110,7 @@ Seven playgrounds where you move a slider and the model changes: regression, cla
 streamlit run interactive-labs/app.py
 ```
 
-No Python on your computer? Open [`labs_in_colab.ipynb`](interactive-labs/labs_in_colab.ipynb) in Colab. The [labs page](interactive-labs/README.md) lists every control.
+No Python on your computer? Open [`labs_in_colab.ipynb`](interactive-labs/labs_in_colab.ipynb) in Colab. The [labs page](interactive-labs/README.md) lists every control, and each lab has [class slides](slides/README.md) with the steps.
 
 ## Google Colab
 

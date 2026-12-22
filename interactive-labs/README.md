@@ -38,7 +38,7 @@ streamlit run interactive-labs/clustering/app.py
 2. **Change one thing.** Two changes at once cannot be told apart.
 3. **Explain.** If the result surprised you, find out why before moving on.
 
-Every lab has a *Things to try* box with guided experiments.
+Every lab has a *Things to try* box with guided experiments. For class, each lab has its own [PowerPoint slides](../slides/README.md) with the steps.
 
 ## Limits
 

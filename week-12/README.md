@@ -19,6 +19,8 @@
 
 ## Notebooks
 
+**In class:** the lecturer uses the [Week 12 lab slides](../slides/week-12-lab-integration-capstone-and-coursework.pptx), with each step to follow.
+
 | Notebook | What you do | Open in Colab |
 |---|---|---|
 | [1. Capstone template](notebooks/01_capstone_template.ipynb) | Copy it, and replace each marked part with your own project | [Launch](https://colab.research.google.com/github/islington-college-ing/data-mining-and-machine-learning-workshop/blob/main/week-12/notebooks/01_capstone_template.ipynb) |
